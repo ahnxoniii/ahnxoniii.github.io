@@ -20,11 +20,15 @@ I enjoy exploring new ideas and research directions, and I am always open to col
 
 **Pukyong National University**  
 B.S. in Electronic Engineering, School of Electronics and Information Communication Engineering  
-Graduated in February 2026
+Mar. 2022 – Feb. 2026
+
+**Pusan National University**  
+M.S. in Artificial Intelligence, School of of Information and Biomedical Engineering  
+Sep. 2026 - Present
 
 ## Research Experience
 
-**Research Student**  
+**Undergraduate research student**  
 Image & Vision Computing Lab, Pukyong National University  
 Advisor: Prof. Hanhoon Park   
 Feb. 2024 – Feb. 2026  
