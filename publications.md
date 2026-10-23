@@ -11,7 +11,7 @@ permalink: /publications/
 **Soeun An**, Jinsun Park  
 *대한전자공학회 하계학술대회 논문집*, pp. ??, 2026.06 
 
-[Paper](?) / [Code](https://github.com/ahnxoniii/Sign_IDD_face)
+[Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12993110) / [Code](https://github.com/ahnxoniii/Sign_IDD_face)
 
 ### R2-ESRGAN: 블라인드 이미지 초해상화를 위한 ESRGAN 성능 개선
 
@@ -36,4 +36,4 @@ permalink: /publications/
 **Soeun An**, Gyeongheon Kim, Heeyoung Do, Junhyeok Im, Hanhoon Park  
 *대한임베디드공학회 ICT대학생논문경진대회 논문집*, pp. 112-114, 2025.06 **[우수 논문 발표상]**
 
-[Paper](https://논문링크) / [Code](https://github.com/ahnxoniii/Kartriders_Tarumi)
+[Paper](https://논문링크) / [Code](https://github.com/ahnxoniii/Tarumi-kartweb)
