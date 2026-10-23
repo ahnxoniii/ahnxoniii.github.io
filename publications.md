@@ -9,7 +9,7 @@ permalink: /publications/
 ### 비수지적 요소 반영을 위한 얼굴 키포인트 기반 수어 생성 기법 
 
 **Soeun An**, Jinsun Park  
-*대한전자공학회 하계학술대회 논문집*, pp. ??, 2026.06 
+*대한전자공학회 하계학술대회 논문집*, pp. 1,846-1,850, 2026.06 
 
 [Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12993110) / [Code](https://github.com/ahnxoniii/Sign_IDD_face)
 
