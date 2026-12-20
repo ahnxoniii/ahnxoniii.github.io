@@ -1,0 +1,107 @@
+:root {
+  color-scheme: dark;
+  --bg: #08090b; --text: #f4efe6; --muted: #a9adb5;
+  --line: #26282e; --fill: #15171b; --accent: #ffcf96;
+}
+@font-face { font-family: "Unbounded"; src: url("fonts/unbounded-latin.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+/* The Korean file is only downloaded on pages that contain Korean. */
+@font-face { font-family: "Pretendard"; src: url("fonts/pretendard-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0020-024F, U+2000-206F, U+20A9, U+20AC, U+2122, U+2190-2193, U+2212; }
+@font-face { font-family: "Pretendard"; src: url("fonts/pretendard-korean.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+3000-303F, U+3131-318E, U+AC00-D7A3; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 1rem/1.65 Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+nav, main, footer { max-width: 54rem; margin: 0 auto; padding-inline: 1.25rem; }
+nav {
+  position: sticky; top: 0; z-index: 1; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; padding-block: .9rem;
+  border-bottom: 1px solid var(--line); font-size: .95rem;
+}
+a { color: var(--accent); text-underline-offset: .2em; }
+nav a { color: var(--text); text-decoration: none; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+p { margin: 0 0 .8rem; }
+h1, h2 { font-weight: 600; }
+h1 { font-size: 2.9rem; line-height: 1.2; letter-spacing: -.02em; margin: 0 0 .5rem; }
+h2 { font-size: 1.4rem; margin: 0 0 1.2rem; }
+h3 { font-size: 1.08rem; line-height: 1.4; font-weight: 600; margin: 0 0 .25rem; }
+header { display: grid; grid-template-columns: 1fr 13rem; gap: 3rem; align-items: start; padding-block: 3rem 2.2rem; }
+header:not(:has(.photo)) { grid-template-columns: minmax(0, 44rem); }
+.photo { width: 13rem; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+div.photo { display: grid; place-items: center; background: var(--fill); color: var(--muted); }
+main > h1 { margin: 3rem 0 2rem; }
+section { border-top: 1px solid var(--line); padding-block: 2.2rem; }
+.role, .venue, dt, footer { color: var(--muted); }
+.role { font-size: 1.1rem; }
+.links { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; }
+article { max-width: 44rem; }
+.illustrated { max-width: none; display: grid; grid-template-columns: 15rem 1fr; gap: 1.6rem; align-items: start; }
+/* Two figures that take turns: model, then results. Pointing at them pauses. */
+.flip { position: relative; width: 100%; max-width: 17rem; aspect-ratio: 2; border-radius: 4px; overflow: hidden; background: #fff; }
+.flip img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.flip img + img { opacity: 0; animation: flip 7s infinite; }
+.flip:hover img { animation-play-state: paused; }
+@keyframes flip { 0%, 46% { opacity: 0; } 50%, 96% { opacity: 1; } }
+/* Research: cards with animations drawn by research.js */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+.card { margin: 0 !important; max-width: none; background: var(--fill); border-radius: 12px; overflow: hidden; }
+.card h2 { font-size: 1.2rem; line-height: 1.4; margin: 1.2rem 1.2rem .35rem; }
+.card p { margin: 0 1.2rem 1.4rem; color: var(--muted); }
+.slides { position: relative; aspect-ratio: 16 / 9; border-bottom: 1px solid var(--line); }
+.slides canvas { display: block; width: 100%; height: 100%; }
+.slides canvas[hidden] { display: none; }
+.slides button { position: absolute; top: 50%; translate: 0 -50%; width: 2.2rem; height: 2.2rem; padding: 0; border: 0; border-radius: 50%; background: rgb(70 73 80 / .75); color: #fff; font: inherit; line-height: 1; cursor: pointer; }
+.slides button:hover { background: #6b6f78; }
+.prev { left: .5rem; } .next { right: .5rem; }
+sup { line-height: 0; font-size: .7em; }
+a:not([href]) { text-decoration: underline; cursor: pointer; }
+.award { color: var(--accent); font-weight: 600; }
+article + article { margin-top: 2.4rem; }
+article p { margin-bottom: .35rem; }
+dl { display: grid; grid-template-columns: 12.5rem 1fr; gap: .7rem 1rem; margin: 0; }
+dd { margin: 0; }
+dl.contact { grid-template-columns: 5rem 1fr; gap: .3rem 1rem; }
+.contact dd { margin: 0; }
+footer { border-top: 1px solid var(--line); padding-block: 1.5rem; font-size: .9rem; }
+@media (max-width: 40rem) {
+  nav { column-gap: .95rem; }
+  header, .illustrated, .cards { grid-template-columns: 1fr; gap: 1.2rem; }
+  header .photo { order: -1; width: 9rem; }
+  dl { grid-template-columns: 1fr; gap: 0; }
+  dd { margin-bottom: 1rem; }
+}
+:lang(ko) { word-break: keep-all; }
+nav a[aria-current] { color: var(--accent); font-weight: 600; }
+
+/* Home: full-screen artwork */
+@view-transition { navigation: auto; }
+.home { overflow: hidden; }
+.home nav { border-color: transparent; background: none; }
+.home main { max-width: none; padding: 0; }
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; background: var(--bg); cursor: pointer; }
+.intro { position: fixed; left: max(1.25rem, calc(50vw - 25.75rem)); bottom: 1.1rem; pointer-events: none; }
+.intro h1 { font-family: Unbounded, "Malgun Gothic", sans-serif; font-weight: 300; letter-spacing: 0; color: #fffaf0; }
+.intro p { margin: 0; color: var(--muted); }
+.drawn .intro h1 { position: fixed; left: 0; top: 0; margin: 0; line-height: 1.5; white-space: nowrap; opacity: 0; } /* placed by conjure.js */
+@media (prefers-reduced-motion: no-preference) {
+  .intro p { animation: appear 2s 1.4s both; }
+  @keyframes appear { from { opacity: 0; } }
+}
+@media (prefers-reduced-motion: reduce) { .flip { aspect-ratio: auto; } .flip img { position: static; display: block; height: auto; } .flip img + img { opacity: 1; animation: none; } }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+/* The next page, pulled down over the artwork like a shutter (moved by conjure.js) */
+.shutter { position: fixed; inset: 0; z-index: 2; transform: translateY(-110%); background: var(--bg); pointer-events: none; will-change: transform; }
+.shutter iframe { display: block; width: 100%; height: 100%; border: 0; }
+.shutter::before { /* slats, and the shadow of each hand */
+  content: ""; position: absolute; inset: 0; opacity: var(--slats, 1);
+  background:
+    radial-gradient(9rem 7rem at var(--left, 60%) 100%, rgb(0 0 0 / .5), transparent),
+    radial-gradient(9rem 7rem at var(--right, 40%) 100%, rgb(0 0 0 / .5), transparent),
+    repeating-linear-gradient(to top, rgb(0 0 0 / .55) 0 2px, rgb(255 255 255 / .16) 2px 3px, rgb(255 255 255 / .05) 1rem, rgb(0 0 0 / .20) 2.4rem);
+}
+.shutter::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 14px; background: linear-gradient(#fffaf0, #c9c4ba 40%, #4b4843); } /* the bar the hands hold; same height as PULL.rail */
+.closing #scene { z-index: 3; background: none; pointer-events: none; }

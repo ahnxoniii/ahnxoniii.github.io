@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Soeun An</title>
+<meta name="description" content="Research interests of Soeun An: super-resolution and sign language production.">
+<link rel="stylesheet" href="style.css">
+<script src="research.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="research.html" aria-current="page">Research</a>
+  <a href="publications.html">Publications</a>
+  <a href="projects.html">Projects</a>
+</nav>
+
+<main>
+<h1>Research</h1>
+<section>
+  <div class="cards">
+    <article class="card">
+      <div class="slides">
+        <canvas data-scene="single" width="640" height="360" role="img" aria-label="A blocky low-resolution picture of a butterfly is swept into a sharp high-resolution one"></canvas>
+        <canvas data-scene="reference" width="640" height="360" role="img" aria-label="Sharp patches found in a reference image fly over to a low-resolution input and fill in its detail" hidden></canvas>
+        <button class="prev" type="button" aria-label="Previous animation: Super-Resolution">←</button>
+        <button class="next" type="button" aria-label="Next animation: Super-Resolution">→</button>
+      </div>
+      <h2>Super-Resolution</h2>
+      <p>Restoring the lost detail of a low-resolution image to produce a sharp, high-resolution one.</p>
+    </article>
+    <article class="card">
+      <div class="slides">
+        <canvas data-scene="sentence" width="640" height="360" role="img" aria-label="The words Hello, I love you light up in turn while a figure made of keypoints signs them"></canvas>
+        <canvas data-scene="diffusion" width="640" height="360" role="img" aria-label="Random points are denoised step by step into a figure signing I love you" hidden></canvas>
+        <button class="prev" type="button" aria-label="Previous animation: Sign Language Production">←</button>
+        <button class="next" type="button" aria-label="Next animation: Sign Language Production">→</button>
+      </div>
+      <h2>Sign Language Production</h2>
+      <p>Generating sign language poses from text, with both hand movements and facial expressions.</p>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer>© Soeun An</footer>
+</body>
+</html>

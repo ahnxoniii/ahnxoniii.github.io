@@ -1,11 +1,30 @@
----  
-layout: page  
-title: Home  
-cover: true
----  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soeun An</title>
+<meta name="description" content="Soeun An, M.S. student at Pusan National University, working on sign language generation.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<nav aria-label="Main">
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="about.html">About</a>
+  <a href="research.html">Research</a>
+  <a href="publications.html">Publications</a>
+  <a href="projects.html">Projects</a>
+</nav>
 
-Hi, I’m Soeun An.  
-
-I am a graduate student in South Korea, interested in Computer Vision and its related research areas.  
-I enjoy exploring new ideas and research directions, and I am always open to collaboration with people who share similar interests.   
-For more information, please visit other pages. 
+<main>
+  <canvas id="scene" role="img" aria-label="Two porcelain hands shape a sphere of light and hold the name between their palms"></canvas>
+  <div class="intro">
+    <h1>Soeun An</h1>
+    <p>Sign language generation<br>Pusan National University</p>
+    <p>Click to replay.</p>
+  </div>
+</main>
+<script src="avatar.js"></script>
+<script src="conjure.js"></script>
+</body>
+</html>
